@@ -1,1 +1,0 @@
-https://github.com/paolofrancioso/telegrambot-amazon-bitly/wiki/Constants
